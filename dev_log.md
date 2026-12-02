@@ -132,3 +132,4 @@
 - [2026-11-26] (Thursday) Reviewed PBKDF2-SHA256 iteration count — 100k is current NIST recommendation
 - [2026-11-27] (Friday) Tested encrypt/decrypt round-trip on binary files — byte-perfect match verified
 - [2026-11-30] (Monday) Reviewed OpenSSL EVP_EncryptFinal_ex padding behavior
+- [2026-12-02] (Wednesday) Verified wrong password produces garbled output, not a crash
