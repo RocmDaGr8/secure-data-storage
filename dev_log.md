@@ -134,3 +134,4 @@
 - [2026-11-30] (Monday) Reviewed OpenSSL EVP_EncryptFinal_ex padding behavior
 - [2026-12-02] (Wednesday) Verified wrong password produces garbled output, not a crash
 - [2026-12-03] (Thursday) Reviewed Makefile — added clean target for build artifacts
+- [2026-12-04] (Friday) Cross-checked key derivation against OpenSSL CLI enc -pbkdf2 output
