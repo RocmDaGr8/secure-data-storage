@@ -136,3 +136,4 @@
 - [2026-12-03] (Thursday) Reviewed Makefile — added clean target for build artifacts
 - [2026-12-04] (Friday) Cross-checked key derivation against OpenSSL CLI enc -pbkdf2 output
 - [2026-12-04] (Friday) Cross-checked key derivation against OpenSSL CLI enc -pbkdf2 output
+- [2026-12-07] (Monday) Tested encrypt/decrypt round-trip on binary files — byte-perfect match verified
