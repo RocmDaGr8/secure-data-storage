@@ -137,3 +137,4 @@
 - [2026-12-04] (Friday) Cross-checked key derivation against OpenSSL CLI enc -pbkdf2 output
 - [2026-12-04] (Friday) Cross-checked key derivation against OpenSSL CLI enc -pbkdf2 output
 - [2026-12-07] (Monday) Tested encrypt/decrypt round-trip on binary files — byte-perfect match verified
+- [2026-12-09] (Wednesday) Checked AES-256-CBC output format: [salt 8B][IV 16B][ciphertext]
