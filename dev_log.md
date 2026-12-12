@@ -140,3 +140,4 @@
 - [2026-12-09] (Wednesday) Checked AES-256-CBC output format: [salt 8B][IV 16B][ciphertext]
 - [2026-12-10] (Thursday) Reviewed OpenSSL EVP_EncryptFinal_ex padding behavior
 - [2026-12-11] (Friday) Tested with large file (100MB) — memory usage stays flat with chunked reads
+- [2026-12-12] (Saturday) Verified wrong password produces garbled output, not a crash
