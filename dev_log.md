@@ -147,3 +147,4 @@
 - [2026-12-17] (Thursday) Tested encrypt/decrypt round-trip on binary files — byte-perfect match verified
 - [2026-12-18] (Friday) Verified random salt generation produces unique values across runs
 - [2026-12-21] (Monday) Tested with large file (100MB) — memory usage stays flat with chunked reads
+- [2026-12-22] (Tuesday) Verified wrong password produces garbled output, not a crash
