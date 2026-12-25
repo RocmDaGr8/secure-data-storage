@@ -150,3 +150,4 @@
 - [2026-12-22] (Tuesday) Verified wrong password produces garbled output, not a crash
 - [2026-12-23] (Wednesday) Reviewed Makefile — added clean target for build artifacts
 - [2026-12-24] (Thursday) Cross-checked key derivation against OpenSSL CLI enc -pbkdf2 output
+- [2026-12-25] (Friday) Reviewed IV uniqueness requirement — confirmed fresh random IV per encryption
