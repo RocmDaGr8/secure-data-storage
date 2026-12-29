@@ -152,3 +152,4 @@
 - [2026-12-24] (Thursday) Cross-checked key derivation against OpenSSL CLI enc -pbkdf2 output
 - [2026-12-25] (Friday) Reviewed IV uniqueness requirement — confirmed fresh random IV per encryption
 - [2026-12-28] (Monday) Verified random salt generation produces unique values across runs
+- [2026-12-29] (Tuesday) Checked AES-256-CBC output format: [salt 8B][IV 16B][ciphertext]
