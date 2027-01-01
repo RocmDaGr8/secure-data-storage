@@ -155,3 +155,4 @@
 - [2026-12-29] (Tuesday) Checked AES-256-CBC output format: [salt 8B][IV 16B][ciphertext]
 - [2026-12-30] (Wednesday) Reviewed OpenSSL EVP_EncryptFinal_ex padding behavior
 - [2026-12-31] (Thursday) Tested with large file (100MB) — memory usage stays flat with chunked reads
+- [2027-01-01] (Friday) Tested encrypt/decrypt round-trip on binary files — byte-perfect match verified
